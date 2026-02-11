@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+body{
+    background-color: lightgray;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    color: red;
+    text-align: center;
+}
+button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
